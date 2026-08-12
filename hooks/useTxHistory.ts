@@ -1,23 +1,24 @@
 "use client";
 
-import { useQuery } from "@tanstack/react-query";
+import { useQuery } from "convex/react";
 import { useAccount } from "wagmi";
-import type { BridgeTx } from "@/types/bridge";
+import { api } from "@/convex/_generated/api";
 
-// TODO: Replace with real on-chain event indexer / subgraph
-async function fetchTxHistory(address: string): Promise<BridgeTx[]> {
-  await new Promise((r) => setTimeout(r, 400));
-  return []; // Returns empty; hook into real events / subgraph here
-}
-
+/**
+ * Real Convex-backed transaction history hook.
+ * Replaces the previous stub that returned an empty array.
+ */
 export function useTxHistory() {
   const { address } = useAccount();
 
-  return useQuery({
-    queryKey: ["tx-history", address],
-    queryFn: () => fetchTxHistory(address!),
-    enabled: !!address,
-    staleTime: 15_000,
-    refetchInterval: 30_000,
-  });
+  const data = useQuery(
+    api.transactions.getUserTransactions,
+    address ? { walletAddress: address.toLowerCase(), limit: 50 } : "skip",
+  );
+
+  return {
+    data: data ?? [],
+    isLoading: data === undefined,
+    isError: false,
+  };
 }

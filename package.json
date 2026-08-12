@@ -16,7 +16,9 @@
     "contracts:deploy:sepolia": "hardhat run scripts/deploy.ts --network sepolia"
   },
   "dependencies": {
+    "@auth/core": "^0.41.1",
     "@base-ui/react": "^1.7.0",
+    "@convex-dev/auth": "^0.0.95",
     "@heroicons/react": "^2.2.0",
     "@hookform/resolvers": "^5.7.1",
     "@rainbow-me/rainbowkit": "^2.2.11",

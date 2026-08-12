@@ -6,6 +6,8 @@ import { ConnectButton } from "@/components/wallet/ConnectButton";
 import { NetworkBadge } from "@/components/wallet/NetworkBadge";
 import { cn } from "@/lib/utils";
 import { Logo } from "@/components/ui/Logo";
+import { useConvexAuth } from "@/hooks/useConvexAuth";
+import { Squares2X2Icon } from "@heroicons/react/24/outline";
 
 const NAV_LINKS = [
   { href: "/", label: "Home" },
@@ -17,6 +19,7 @@ const NAV_LINKS = [
 
 export function Navbar() {
   const pathname = usePathname();
+  const { isConnected, isAdmin } = useConvexAuth();
 
   return (
     <header className="sticky top-0 z-50 w-full py-3 px-4 transition-all">
@@ -50,6 +53,15 @@ export function Navbar() {
         {/* Right CTA Actions */}
         <div className="flex items-center gap-3">
           <NetworkBadge />
+          {isConnected && (
+            <Link
+              href={isAdmin ? "/admin" : "/dashboard"}
+              className="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-full text-xs font-semibold border border-border/60 text-foreground hover:bg-muted transition-colors"
+            >
+              <Squares2X2Icon className="h-3.5 w-3.5" />
+              {isAdmin ? "Admin" : "Dashboard"}
+            </Link>
+          )}
           <Link
             href="/bridge"
             className="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-full text-xs font-semibold text-white bg-orange-500 hover:bg-orange-600 transition-colors shadow-md shadow-orange-500/20"
