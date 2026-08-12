@@ -62,7 +62,7 @@ export function TokenSelector({
                 )}
               >
                 <img
-                  src={`https://api.dicebear.com/9.x/shapes/svg?seed=${token.symbol}`}
+                  src={token.logoUrl}
                   alt={token.symbol}
                   className="w-5 h-5 rounded-full"
                 />

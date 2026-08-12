@@ -69,7 +69,7 @@ export function PricingSection() {
   return (
     <section className="relative py-24 px-4 sm:px-6 container mx-auto overflow-hidden">
       {/* Watermark Text (FineX style) */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 text-[120px] sm:text-[180px] lg:text-[220px] font-black tracking-widest uppercase watermark-text leading-none select-none -z-10 opacity-60">
+      <div className="absolute -top-12 sm:-top-24 left-1/2 -translate-x-1/2 text-[120px] sm:text-[180px] lg:text-[220px] font-black tracking-widest uppercase watermark-text leading-none select-none -z-10 opacity-20">
         PRICING
       </div>
 
@@ -97,7 +97,7 @@ export function PricingSection() {
             {FEATURES_INCLUDED.map((feat) => (
               <div key={feat} className="flex items-center gap-2 text-xs font-semibold text-muted-foreground">
                 <div className="h-4 w-4 rounded-full bg-orange-500/10 text-orange-600 flex items-center justify-center shrink-0">
-                  <CheckIcon className="h-5 w-5" />
+                  <CheckIcon className="h-2.5 w-2.5 stroke-[3]" />
                 </div>
                 <span>{feat}</span>
               </div>

@@ -26,7 +26,7 @@ export function ChainIcon({
       title={chain.name}
     >
       <img
-        src={`https://api.dicebear.com/9.x/shapes/svg?seed=${chain.name}`}
+        src={chain.logoUrl}
         alt={chain.name}
         width={size}
         height={size}

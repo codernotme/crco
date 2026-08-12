@@ -9,7 +9,7 @@ export function TestimonialsSection() {
   return (
     <section className="relative py-24 px-4 sm:px-6 container mx-auto overflow-hidden">
       {/* Watermark Text (FineX style) */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 text-[100px] sm:text-[160px] lg:text-[200px] font-black tracking-widest uppercase watermark-text leading-none select-none -z-10 opacity-60">
+      <div className="absolute -top-12 sm:-top-24 left-1/2 -translate-x-1/2 text-[100px] sm:text-[160px] lg:text-[200px] font-black tracking-widest uppercase watermark-text leading-none select-none -z-10 opacity-20">
         TESTIMONIALS
       </div>
 
@@ -29,7 +29,7 @@ export function TestimonialsSection() {
                 ))}
               </div>
 
-              <ChatBubbleBottomCenterTextIcon  className="text-amber-400/50 mb-2" />
+              <ChatBubbleBottomCenterTextIcon className="h-16 w-16 text-amber-400/50 mb-2" />
 
               <p className="text-sm sm:text-base font-semibold text-amber-950 dark:text-amber-100 leading-relaxed mb-6">
                 "Causeway Bridge completely eliminated our cross-chain friction. The automated LockAndMint smart contracts and Merkle proof verifier give our team 100% confidence."

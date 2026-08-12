@@ -7,7 +7,7 @@ export function BentoFeatures() {
   return (
     <section className="relative py-20 px-4 sm:px-6 container mx-auto overflow-hidden">
       {/* FineX Watermark Outline Background */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 text-[120px] sm:text-[180px] lg:text-[220px] font-black tracking-widest uppercase watermark-text leading-none select-none -z-10 opacity-60">
+      <div className="absolute -top-12 sm:-top-24 left-1/2 -translate-x-1/2 text-[120px] sm:text-[180px] lg:text-[220px] font-black tracking-widest uppercase watermark-text leading-none select-none -z-10 opacity-20">
         FEATURES
       </div>
 

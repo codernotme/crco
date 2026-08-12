@@ -27,7 +27,7 @@ export function ContactSection() {
   return (
     <section className="relative py-24 px-4 sm:px-6 container mx-auto overflow-hidden">
       {/* Watermark Text (FineX style) */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 text-[100px] sm:text-[160px] lg:text-[200px] font-black tracking-widest uppercase watermark-text leading-none select-none -z-10 opacity-60">
+      <div className="absolute -top-12 sm:-top-24 left-1/2 -translate-x-1/2 text-[100px] sm:text-[160px] lg:text-[200px] font-black tracking-widest uppercase watermark-text leading-none select-none -z-10 opacity-20">
         CONTACT US
       </div>
 
@@ -131,7 +131,7 @@ export function ContactSection() {
             <div className="relative w-full max-w-xs h-80 rounded-3xl bg-gradient-to-br from-amber-100 via-amber-200 to-orange-200 dark:from-zinc-900 dark:to-zinc-800 border border-amber-300/40 p-6 flex flex-col justify-between shadow-xl">
               <div className="flex justify-between items-center text-amber-950 dark:text-amber-100">
                 <span className="text-xs font-bold uppercase font-mono">Causeway Support</span>
-                <ShieldCheckIcon  className="text-orange-500" />
+                <ShieldCheckIcon className="h-12 w-12 text-orange-500" />
               </div>
 
               <div className="space-y-3 bg-white/80 dark:bg-black/50 backdrop-blur-md rounded-2xl p-4 border border-white/60">

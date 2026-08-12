@@ -9,7 +9,7 @@ export function AboutSection() {
   return (
     <section className="relative py-24 px-4 sm:px-6 container mx-auto overflow-hidden">
       {/* Watermark Text (FineX style) */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 text-[120px] sm:text-[180px] lg:text-[220px] font-black tracking-widest uppercase watermark-text leading-none select-none -z-10 opacity-60">
+      <div className="absolute -top-12 sm:-top-24 left-1/2 -translate-x-1/2 text-[120px] sm:text-[180px] lg:text-[220px] font-black tracking-widest uppercase watermark-text leading-none select-none -z-10 opacity-20">
         ABOUT US
       </div>
 
@@ -60,12 +60,12 @@ export function AboutSection() {
         {/* FineX Orange Banner Badge Overlay */}
         <div className="relative z-20 max-w-xl mx-auto -mt-10 rounded-2xl bg-gradient-to-r from-orange-500 to-amber-500 p-4 text-white shadow-xl flex flex-wrap items-center justify-around gap-4 text-center">
           <div className="flex items-center gap-2">
-            <ShieldCheckIcon  className="text-white" />
+            <ShieldCheckIcon className="h-6 w-6 text-white" />
             <span className="text-sm font-bold">100% On-Chain Proofs</span>
           </div>
           <div className="h-6 w-px bg-white/30 hidden sm:block" />
           <div className="flex items-center gap-2">
-            <CheckCircleIcon  className="text-white" />
+            <CheckCircleIcon className="h-6 w-6 text-white" />
             <span className="text-sm font-bold">Audited Smart Contracts</span>
           </div>
         </div>

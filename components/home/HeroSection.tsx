@@ -18,7 +18,7 @@ export function HeroSection() {
         >
           {/* Tag pill */}
           <div className="inline-flex items-center gap-2 rounded-full border border-orange-500/20 bg-orange-500/10 px-4 py-1.5 text-xs font-semibold text-orange-600 dark:text-orange-400">
-            <SparklesIcon   className="text-orange-500" />
+            <SparklesIcon className="h-4 w-4 text-orange-500" />
             <span>Next-Gen Cross-Chain Protocol</span>
           </div>
 
@@ -56,7 +56,7 @@ export function HeroSection() {
               className="h-12 px-7 rounded-full border-border/80 text-foreground hover:bg-muted font-semibold gap-2"
             >
               <span>Contract Docs</span>
-              <ArrowRightIcon  className="-rotate-45" />
+              <ArrowRightIcon className="h-4 w-4 -rotate-45" />
             </Button>
           </div>
 
